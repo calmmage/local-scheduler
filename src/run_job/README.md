@@ -1,0 +1,1 @@
+Simple, one-off prototype that runs a single job without the headache of a full job system.

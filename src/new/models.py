@@ -17,6 +17,9 @@ class Job(BaseModel):
     # cwd: Optional[str] = None# todo: add default - path to job
     # args: Optional[list[str]] = None
 
+    # Job schedule
+    period: Optional[int] = None  # in seconds
+
 
 class JobRun(BaseModel):
     job: Job

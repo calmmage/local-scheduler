@@ -1,0 +1,1 @@
+Run all jobs once, with proper checks, but not continuously.
